@@ -5,7 +5,7 @@ continue with above link and
 create dashboard and create this website bigger and longer and add new feature icon and automation  farmer cartoon and create professionalism also add connect with whatapp and facebook and link with api with there icon
 and also create a preview and zip file of this and also add new feature according to you
 
-This project was built with [Lovable](https://lovable.dev).
+This project was built with (https://lovable.dev).
 
 **Live app**: https://fieldwise-farm-social.lovable.app
 
